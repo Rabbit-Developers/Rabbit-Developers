@@ -1,35 +1,35 @@
 <p align="center">
-  <img src="assets/banner.svg" width="100%" alt="Rabbit Developers: apps que deixam o seu computador mais leve de usar" />
+  <img src="assets/banner.svg" width="100%" alt="Rabbit Developers: apps that make your computer easier to use" />
 </p>
 
 <h1 align="center">Rabbit Developers 🐇</h1>
 
-<h3 align="center">Olá 👋 Nós criamos o Nenu</h3>
+<h3 align="center">Hi 👋 We make Nenu</h3>
 
-## 💫 Sobre nós
+## 💫 About us
 
-<img src="assets/nenu-ilha.svg" align="right" width="42%" alt="Ilustração do Nenu: uma ilha preta no topo da tela mostrando a música" />
+<img src="assets/nenu-island.svg" align="right" width="42%" alt="Illustration of Nenu: a black island at the top of the screen showing music" />
 
-🏝️ Criamos o **Nenu**, uma ilha no topo da tela do Windows 10 e 11.
+🏝️ We make **Nenu**, an island at the top of your Windows 10 and 11 screen.
 
-🎵 Ela mostra o que importa agora: música com letra, agenda, clima e timers.
+🎵 It shows what matters right now: music with lyrics, calendar, weather and timers.
 
-🎙️ Os comandos de voz são reconhecidos no seu PC. Nenhum áudio vai para a internet.
+🎙️ Voice commands are recognized on your PC. No audio is sent to the internet.
 
-🔒 Não vendemos dados e não colocamos anúncios nem rastreadores no aplicativo.
+🔒 We don't sell data, and the app has no ads or trackers.
 
-🌎 O Nenu fala português, inglês e espanhol.
+🌎 Nenu speaks English, Portuguese and Spanish.
 
 <br clear="both" />
 
-<p align="right"><b>🌟 Siga a gente</b></p>
+<p align="right"><b>🌟 Follow us</b></p>
 <p align="right">
   <a href="https://www.instagram.com/rabbitdevs.app/"><img src="assets/badge-instagram.svg" alt="Instagram" /></a>
   <a href="https://github.com/Rabbit-Developers"><img src="assets/badge-github.svg" alt="GitHub" /></a>
-  <a href="https://nenu-site.vercel.app/"><img src="assets/badge-site.svg" alt="Site do Nenu" /></a>
+  <a href="https://nenu-site.vercel.app/en/"><img src="assets/badge-site.svg" alt="Nenu website" /></a>
 </p>
 
-<h2 align="center">🛠️ Linguagens e ferramentas</h2>
+<h2 align="center">🛠️ Languages and tools</h2>
 
 <p align="center">
   <img src="assets/tile-html.svg" width="48" alt="HTML" />
@@ -41,18 +41,18 @@
   <img src="assets/tile-vercel.svg" width="48" alt="Vercel" />
 </p>
 
-<h2 align="center">📊 Estatísticas do GitHub</h2>
+<h2 align="center">📊 GitHub stats</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rabbit-Developers&locale=pt_BR&background=0A0A0A&border=253745&stroke=253745&ring=30D158&fire=30D158&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=30D158&sideLabels=A1A1AA&dates=A1A1AA&border_radius=12" alt="Contribuições da Rabbit Developers no GitHub" />
+  <img src="https://streak-stats.demolab.com?user=Rabbit-Developers&background=0A0A0A&border=253745&stroke=253745&ring=30D158&fire=30D158&currStreakNum=FAFAFA&sideNums=FAFAFA&currStreakLabel=30D158&sideLabels=A1A1AA&dates=A1A1AA&border_radius=12" alt="Rabbit Developers contributions on GitHub" />
 </p>
 
-<h2 align="center">🔌 O Nenu funciona com</h2>
+<h2 align="center">🔌 Nenu works with</h2>
 
 <p align="center">
   <img src="assets/badge-spotify.svg" alt="Spotify" />
   <img src="assets/badge-ytmusic.svg" alt="YouTube Music" />
-  <img src="assets/badge-gcal.svg" alt="Google Agenda" />
+  <img src="assets/badge-gcal.svg" alt="Google Calendar" />
   <img src="assets/badge-outlook.svg" alt="Outlook" />
   <img src="assets/badge-notion.svg" alt="Notion" />
   <img src="assets/badge-todoist.svg" alt="Todoist" />
@@ -63,20 +63,20 @@
   <img src="assets/badge-gemini.svg" alt="Gemini" />
 </p>
 
-<h2 align="center">⭐ Nosso produto</h2>
+<h2 align="center">⭐ Our product</h2>
 
 <table align="center">
   <tr>
     <td align="center" width="180">
-      <a href="https://nenu-site.vercel.app/"><img src="assets/nenu.png" width="112" alt="Ícone do Nenu" /></a>
+      <a href="https://nenu-site.vercel.app/en/"><img src="assets/nenu.png" width="112" alt="Nenu icon" /></a>
     </td>
     <td>
       <h3>Nenu</h3>
-      <p>Em repouso, é uma pílula preta com a hora e o clima. Quando algo acontece, ela se abre no tamanho certo e volta a encolher depois.</p>
-      <p><b>Windows 10 e 11, 64 bits</b></p>
+      <p>At rest, it's a black pill with the time and weather. When something happens, it opens to the right size, then shrinks back.</p>
+      <p><b>Windows 10 and 11, 64-bit</b></p>
       <p>
-        <a href="https://github.com/Rabbit-Developers2/Nenu-releases/releases/latest"><img src="assets/badge-baixar.svg" alt="Baixar o Nenu" /></a>
-        <a href="https://github.com/Rabbit-Developers2/Nenu-releases/issues"><img src="assets/badge-problema.svg" alt="Relatar um problema" /></a>
+        <a href="https://github.com/Rabbit-Developers2/Nenu-releases/releases/latest"><img src="assets/badge-download.svg" alt="Download Nenu" /></a>
+        <a href="https://github.com/Rabbit-Developers2/Nenu-releases/issues"><img src="assets/badge-issue.svg" alt="Report an issue" /></a>
       </p>
     </td>
   </tr>
@@ -88,4 +88,4 @@
   <img src="assets/footer.svg" width="100%" alt="" />
 </p>
 
-<p align="center"><sub>Copyright © 2026 Rabbit Developers. Todos os direitos reservados.</sub></p>
+<p align="center"><sub>Copyright © 2026 Rabbit Developers. All rights reserved.</sub></p>
